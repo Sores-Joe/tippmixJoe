@@ -1,823 +1,13 @@
 {
-  "updated_at": "2026-11-30T19:24:12.797657+00:00",
+  "updated_at": "2026-12-02T02:49:55.505077+00:00",
   "events": [
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.72,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:24:05+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.67,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.64,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:48+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.66,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:47+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.6,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:32+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.75,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.65,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:31+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.78,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.71,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:33+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.64,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:24:07+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.68,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:47+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.77,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.7,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:49+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.72,
-      "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:24:08+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: AC Milan",
-      "odds": 1.76,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:46+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 5.3,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:24:05+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 5.2,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.3,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:48+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.4,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:47+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.7,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:32+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.75,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.6,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:31+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.83,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.9,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:33+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.4,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:24:07+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.6,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:47+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 5.1,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.9,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:49+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 4.95,
-      "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:24:08+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Cagliari",
-      "odds": 5.5,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:46+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.83,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:24:05+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.7,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.65,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:48+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.8,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:47+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.85,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:32+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 4.0,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.65,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:31+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 4.07,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.8,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:33+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.45,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:24:07+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.6,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:47+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.85,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.7,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:49+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.75,
-      "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:24:08+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Cagliari – AC Milan",
-      "market": "Győztes: Draw",
-      "odds": 3.9,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:46+00:00",
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.38,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.37,
-      "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.15,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.3,
-      "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.35,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.3,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.39,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.3,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.2,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.25,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.36,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.43,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.27,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.46,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Coventry City",
-      "odds": 2.38,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:08+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.53,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.43,
-      "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.3,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.4,
-      "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.4,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.5,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.58,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.3,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.3,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.4,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.4,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.63,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.43,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.65,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Draw",
-      "odds": 3.7,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:08+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 3.06,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.96,
-      "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.7,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.9,
-      "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.95,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.95,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 3.0,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.9,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.7,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.8,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.77,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 3.04,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.8,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 3.05,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Coventry City – Ipswich Town",
-      "market": "Győztes: Ipswich Town",
-      "odds": 2.95,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:08+00:00",
-      "kickoff": "2026-12-01T20:00:00+00:00"
-    },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
-      "odds": 1.48,
+      "odds": 1.44,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -826,25 +16,25 @@
       "market": "Győztes: Chelsea",
       "odds": 1.56,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
-      "odds": 1.5,
+      "odds": 1.45,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
-      "odds": 1.6,
+      "odds": 1.57,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -853,25 +43,25 @@
       "market": "Győztes: Chelsea",
       "odds": 1.63,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
-      "odds": 1.59,
+      "odds": 1.57,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
-      "odds": 1.54,
+      "odds": 1.52,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -880,25 +70,25 @@
       "market": "Győztes: Chelsea",
       "odds": 1.57,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
-      "odds": 1.52,
+      "odds": 1.48,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
-      "odds": 1.64,
+      "odds": 1.61,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -907,16 +97,7 @@
       "market": "Győztes: Chelsea",
       "odds": 1.59,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Chelsea – Crystal Palace",
-      "market": "Győztes: Chelsea",
-      "odds": 1.55,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -924,53 +105,62 @@
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
       "odds": 1.52,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-02T02:49:17+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Chelsea – Crystal Palace",
+      "market": "Győztes: Chelsea",
+      "odds": 1.55,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
-      "odds": 1.54,
+      "odds": 1.56,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Chelsea",
-      "odds": 1.61,
+      "odds": 1.59,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 4.7,
+      "odds": 5.0,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 4.9,
+      "odds": 5.1,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 4.6,
+      "odds": 4.75,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -979,7 +169,7 @@
       "market": "Győztes: Crystal Palace",
       "odds": 4.8,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -988,25 +178,25 @@
       "market": "Győztes: Crystal Palace",
       "odds": 5.29,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 5.0,
+      "odds": 5.2,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 4.7,
+      "odds": 4.9,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1015,16 +205,16 @@
       "market": "Győztes: Crystal Palace",
       "odds": 4.8,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 4.85,
+      "odds": 5.25,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1033,7 +223,7 @@
       "market": "Győztes: Crystal Palace",
       "odds": 5.7,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1042,52 +232,43 @@
       "market": "Győztes: Crystal Palace",
       "odds": 5.15,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 5.2,
+      "odds": 5.5,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:17+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 5.55,
+      "odds": 5.45,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 5.56,
+      "odds": 5.42,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Crystal Palace",
-      "odds": 5.23,
+      "odds": 5.29,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Chelsea – Crystal Palace",
-      "market": "Győztes: Draw",
-      "odds": 4.2,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1095,17 +276,26 @@
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Draw",
       "odds": 4.3,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Draw",
-      "odds": 4.4,
+      "odds": 4.5,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-02T02:49:00+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Chelsea – Crystal Palace",
+      "market": "Győztes: Draw",
+      "odds": 4.5,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1114,7 +304,7 @@
       "market": "Győztes: Draw",
       "odds": 4.33,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1123,7 +313,7 @@
       "market": "Győztes: Draw",
       "odds": 4.67,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1132,7 +322,7 @@
       "market": "Győztes: Draw",
       "odds": 4.3,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1141,7 +331,7 @@
       "market": "Győztes: Draw",
       "odds": 4.5,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1150,25 +340,25 @@
       "market": "Győztes: Draw",
       "odds": 4.2,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Draw",
-      "odds": 4.3,
+      "odds": 4.5,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Draw",
-      "odds": 4.6,
+      "odds": 4.7,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1177,7 +367,7 @@
       "market": "Győztes: Draw",
       "odds": 4.55,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1186,61 +376,61 @@
       "market": "Győztes: Draw",
       "odds": 4.5,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:17+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Draw",
-      "odds": 4.5,
+      "odds": 4.4,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Draw",
-      "odds": 4.52,
+      "odds": 4.41,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Chelsea – Crystal Palace",
       "market": "Győztes: Draw",
-      "odds": 4.51,
+      "odds": 4.61,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Draw",
-      "odds": 3.55,
+      "odds": 3.6,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Draw",
-      "odds": 3.3,
+      "odds": 3.4,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Draw",
-      "odds": 3.42,
+      "odds": 3.48,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1249,7 +439,7 @@
       "market": "Győztes: Draw",
       "odds": 3.45,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1258,16 +448,16 @@
       "market": "Győztes: Draw",
       "odds": 3.67,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Draw",
-      "odds": 3.4,
+      "odds": 3.5,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1276,16 +466,16 @@
       "market": "Győztes: Draw",
       "odds": 3.4,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Draw",
-      "odds": 3.4,
+      "odds": 3.45,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1294,16 +484,16 @@
       "market": "Győztes: Draw",
       "odds": 3.4,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Draw",
-      "odds": 3.7,
+      "odds": 3.75,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1312,7 +502,7 @@
       "market": "Győztes: Draw",
       "odds": 3.58,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1321,7 +511,7 @@
       "market": "Győztes: Draw",
       "odds": 3.6,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:17+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1330,7 +520,7 @@
       "market": "Győztes: Draw",
       "odds": 3.52,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1339,25 +529,25 @@
       "market": "Győztes: Draw",
       "odds": 3.5,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Draw",
-      "odds": 3.7,
+      "odds": 3.66,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Hull City",
-      "odds": 3.7,
+      "odds": 3.65,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1366,25 +556,25 @@
       "market": "Győztes: Hull City",
       "odds": 3.7,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Hull City",
-      "odds": 3.85,
+      "odds": 3.8,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Hull City",
-      "odds": 3.6,
+      "odds": 3.55,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1393,43 +583,43 @@
       "market": "Győztes: Hull City",
       "odds": 4.04,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Hull City",
-      "odds": 4.0,
+      "odds": 3.8,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Hull City",
-      "odds": 3.8,
+      "odds": 3.75,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Hull City",
-      "odds": 3.8,
+      "odds": 3.73,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Hull City",
-      "odds": 3.8,
+      "odds": 3.75,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1438,7 +628,7 @@
       "market": "Győztes: Hull City",
       "odds": 4.1,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1447,16 +637,16 @@
       "market": "Győztes: Hull City",
       "odds": 3.94,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Hull City",
-      "odds": 3.9,
+      "odds": 3.7,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:17+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1465,7 +655,7 @@
       "market": "Győztes: Hull City",
       "odds": 4.02,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1474,25 +664,25 @@
       "market": "Győztes: Hull City",
       "odds": 4.0,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Hull City",
-      "odds": 4.1,
+      "odds": 4.03,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Nottingham Forest",
-      "odds": 1.86,
+      "odds": 1.88,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1501,25 +691,25 @@
       "market": "Győztes: Nottingham Forest",
       "odds": 1.8,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Nottingham Forest",
-      "odds": 1.89,
+      "odds": 1.97,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Nottingham Forest",
-      "odds": 1.82,
+      "odds": 1.84,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1528,34 +718,34 @@
       "market": "Győztes: Nottingham Forest",
       "odds": 2.01,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Nottingham Forest",
-      "odds": 1.94,
+      "odds": 1.95,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Nottingham Forest",
-      "odds": 1.91,
+      "odds": 1.95,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Nottingham Forest",
-      "odds": 1.84,
+      "odds": 1.88,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1564,16 +754,16 @@
       "market": "Győztes: Nottingham Forest",
       "odds": 1.95,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Nottingham Forest",
-      "odds": 2.0,
+      "odds": 2.02,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1582,16 +772,16 @@
       "market": "Győztes: Nottingham Forest",
       "odds": 1.96,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Nottingham Forest",
-      "odds": 1.9,
+      "odds": 1.95,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:17+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1600,7 +790,7 @@
       "market": "Győztes: Nottingham Forest",
       "odds": 1.92,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1609,25 +799,25 @@
       "market": "Győztes: Nottingham Forest",
       "odds": 1.92,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hull City – Nottingham Forest",
       "market": "Győztes: Nottingham Forest",
-      "odds": 1.93,
+      "odds": 1.96,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.4,
+      "odds": 5.7,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1636,7 +826,7 @@
       "market": "Győztes: Draw",
       "odds": 5.75,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1645,7 +835,7 @@
       "market": "Győztes: Draw",
       "odds": 5.0,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1654,70 +844,70 @@
       "market": "Győztes: Draw",
       "odds": 5.0,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.63,
+      "odds": 5.89,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.7,
+      "odds": 5.9,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.4,
+      "odds": 5.8,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.4,
+      "odds": 5.75,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.4,
+      "odds": 5.8,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 6.0,
+      "odds": 6.2,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.45,
+      "odds": 5.8,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1726,34 +916,34 @@
       "market": "Győztes: Draw",
       "odds": 5.8,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:17+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.55,
+      "odds": 5.65,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.51,
+      "odds": 5.63,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Draw",
-      "odds": 5.88,
+      "odds": 5.86,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1762,7 +952,7 @@
       "market": "Győztes: Liverpool",
       "odds": 1.21,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1771,61 +961,7 @@
       "market": "Győztes: Liverpool",
       "odds": 1.22,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Liverpool – Sunderland",
-      "market": "Győztes: Liverpool",
-      "odds": 1.3,
-      "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Liverpool – Sunderland",
-      "market": "Győztes: Liverpool",
-      "odds": 1.3,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Liverpool – Sunderland",
-      "market": "Győztes: Liverpool",
-      "odds": 1.36,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Liverpool – Sunderland",
-      "market": "Győztes: Liverpool",
-      "odds": 1.26,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Liverpool – Sunderland",
-      "market": "Győztes: Liverpool",
-      "odds": 1.31,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Liverpool – Sunderland",
-      "market": "Győztes: Liverpool",
-      "odds": 1.26,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1833,26 +969,80 @@
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Liverpool",
       "odds": 1.29,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Liverpool – Sunderland",
+      "market": "Győztes: Liverpool",
+      "odds": 1.29,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-02T02:49:53+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Liverpool – Sunderland",
+      "market": "Győztes: Liverpool",
+      "odds": 1.33,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Liverpool – Sunderland",
+      "market": "Győztes: Liverpool",
+      "odds": 1.25,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:57+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Liverpool – Sunderland",
+      "market": "Győztes: Liverpool",
+      "odds": 1.27,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:54+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Liverpool – Sunderland",
+      "market": "Győztes: Liverpool",
+      "odds": 1.24,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Liverpool – Sunderland",
+      "market": "Győztes: Liverpool",
+      "odds": 1.27,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Liverpool",
-      "odds": 1.33,
+      "odds": 1.32,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Liverpool",
-      "odds": 1.33,
+      "odds": 1.31,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1861,25 +1051,25 @@
       "market": "Győztes: Liverpool",
       "odds": 1.27,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:17+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Liverpool",
-      "odds": 1.3,
+      "odds": 1.29,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Liverpool",
-      "odds": 1.3,
+      "odds": 1.28,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1888,7 +1078,7 @@
       "market": "Győztes: Liverpool",
       "odds": 1.3,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1897,7 +1087,7 @@
       "market": "Győztes: Sunderland",
       "odds": 8.5,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1906,16 +1096,34 @@
       "market": "Győztes: Sunderland",
       "odds": 8.5,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Sunderland",
-      "odds": 8.5,
+      "odds": 10.0,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Liverpool – Sunderland",
+      "market": "Győztes: Sunderland",
+      "odds": 10.0,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-02T02:49:53+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Liverpool – Sunderland",
+      "market": "Győztes: Sunderland",
+      "odds": 10.6,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1923,26 +1131,17 @@
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Sunderland",
       "odds": 8.5,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Liverpool – Sunderland",
-      "market": "Győztes: Sunderland",
-      "odds": 9.6,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Liverpool – Sunderland",
-      "market": "Győztes: Sunderland",
-      "odds": 8.0,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Liverpool – Sunderland",
+      "market": "Győztes: Sunderland",
+      "odds": 9.8,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1950,44 +1149,35 @@
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Sunderland",
       "odds": 9.0,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Liverpool – Sunderland",
-      "market": "Győztes: Sunderland",
-      "odds": 8.25,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Sunderland",
-      "odds": 8.4,
+      "odds": 9.9,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Sunderland",
-      "odds": 11.0,
+      "odds": 11.5,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Sunderland",
-      "odds": 9.3,
+      "odds": 10.5,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -1996,34 +1186,34 @@
       "market": "Győztes: Sunderland",
       "odds": 10.0,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:17+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Sunderland",
-      "odds": 9.7,
+      "odds": 10.5,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Sunderland",
-      "odds": 9.65,
+      "odds": 10.55,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Liverpool – Sunderland",
       "market": "Győztes: Sunderland",
-      "odds": 10.14,
+      "odds": 10.61,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2032,16 +1222,16 @@
       "market": "Győztes: Draw",
       "odds": 4.0,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Draw",
-      "odds": 4.35,
+      "odds": 4.25,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2050,7 +1240,7 @@
       "market": "Győztes: Draw",
       "odds": 4.0,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2059,16 +1249,16 @@
       "market": "Győztes: Draw",
       "odds": 4.0,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Draw",
-      "odds": 4.36,
+      "odds": 4.37,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2077,25 +1267,25 @@
       "market": "Győztes: Draw",
       "odds": 4.2,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Draw",
-      "odds": 4.0,
+      "odds": 3.95,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Draw",
-      "odds": 4.0,
+      "odds": 4.15,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2104,25 +1294,25 @@
       "market": "Győztes: Draw",
       "odds": 4.1,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Draw",
-      "odds": 4.4,
+      "odds": 4.3,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Draw",
-      "odds": 4.25,
+      "odds": 4.3,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2131,79 +1321,34 @@
       "market": "Győztes: Draw",
       "odds": 4.3,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:18+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Draw",
-      "odds": 4.25,
+      "odds": 4.2,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Draw",
-      "odds": 4.24,
+      "odds": 4.17,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Draw",
-      "odds": 4.4,
+      "odds": 4.29,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Leeds United",
-      "odds": 4.6,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Leeds United",
-      "odds": 4.75,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Leeds United",
-      "odds": 4.6,
-      "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Leeds United",
-      "odds": 4.6,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Leeds United",
-      "odds": 5.02,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2211,8 +1356,53 @@
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Leeds United",
       "odds": 4.7,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:15+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Leeds United",
+      "odds": 4.5,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:55+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Leeds United",
+      "odds": 4.8,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Leeds United",
+      "odds": 4.75,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-02T02:49:53+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Leeds United",
+      "odds": 5.07,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Leeds United",
+      "odds": 4.5,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2221,34 +1411,7 @@
       "market": "Győztes: Leeds United",
       "odds": 4.9,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Leeds United",
-      "odds": 4.65,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Leeds United",
-      "odds": 4.7,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Leeds United",
-      "odds": 5.4,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2256,44 +1419,71 @@
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Leeds United",
       "odds": 4.9,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Leeds United",
+      "odds": 4.8,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-02T02:49:00+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Leeds United",
+      "odds": 5.3,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-02T02:49:45+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Leeds United",
+      "odds": 5.0,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Leeds United",
-      "odds": 5.2,
+      "odds": 5.0,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:18+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Leeds United",
-      "odds": 5.2,
+      "odds": 5.05,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Leeds United",
-      "odds": 5.2,
+      "odds": 5.04,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Leeds United",
-      "odds": 5.07,
+      "odds": 5.03,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2302,25 +1492,25 @@
       "market": "Győztes: Manchester City",
       "odds": 1.52,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Manchester City",
-      "odds": 1.5,
+      "odds": 1.55,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Manchester City",
-      "odds": 1.67,
+      "odds": 1.65,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2329,7 +1519,7 @@
       "market": "Győztes: Manchester City",
       "odds": 1.65,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2338,52 +1528,16 @@
       "market": "Győztes: Manchester City",
       "odds": 1.7,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Manchester City",
-      "odds": 1.56,
+      "odds": 1.6,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Manchester City",
-      "odds": 1.65,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Manchester City",
-      "odds": 1.57,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Manchester City",
-      "odds": 1.62,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
-      "kickoff": "2026-12-02T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Manchester City – Leeds United",
-      "market": "Győztes: Manchester City",
-      "odds": 1.68,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -2391,53 +1545,89 @@
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Manchester City",
       "odds": 1.66,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:54+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Manchester City",
+      "odds": 1.55,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Manchester City",
+      "odds": 1.65,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-02T02:49:00+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Manchester City",
+      "odds": 1.7,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-02T02:49:45+00:00",
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Manchester City – Leeds United",
+      "market": "Győztes: Manchester City",
+      "odds": 1.67,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Manchester City",
-      "odds": 1.57,
+      "odds": 1.6,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:18+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Manchester City",
-      "odds": 1.6,
+      "odds": 1.62,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Manchester City",
-      "odds": 1.6,
+      "odds": 1.63,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Manchester City – Leeds United",
       "market": "Győztes: Manchester City",
-      "odds": 1.64,
+      "odds": 1.66,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Aston Villa",
-      "odds": 1.83,
+      "odds": 1.82,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2446,7 +1636,7 @@
       "market": "Győztes: Aston Villa",
       "odds": 1.93,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2455,7 +1645,7 @@
       "market": "Győztes: Aston Villa",
       "odds": 1.84,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2464,25 +1654,25 @@
       "market": "Győztes: Aston Villa",
       "odds": 2.02,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Aston Villa",
-      "odds": 1.98,
+      "odds": 1.93,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Aston Villa",
-      "odds": 1.9,
+      "odds": 1.88,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2491,16 +1681,16 @@
       "market": "Győztes: Aston Villa",
       "odds": 1.95,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Aston Villa",
-      "odds": 1.88,
+      "odds": 1.85,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2509,16 +1699,16 @@
       "market": "Győztes: Aston Villa",
       "odds": 1.95,
       "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Aston Villa",
-      "odds": 2.06,
+      "odds": 2.04,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2527,7 +1717,7 @@
       "market": "Győztes: Aston Villa",
       "odds": 1.96,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2536,34 +1726,34 @@
       "market": "Győztes: Aston Villa",
       "odds": 1.9,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:18+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Aston Villa",
-      "odds": 1.95,
+      "odds": 1.92,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Aston Villa",
-      "odds": 1.95,
+      "odds": 1.92,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Aston Villa",
-      "odds": 2.03,
+      "odds": 1.98,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2572,25 +1762,25 @@
       "market": "Győztes: Draw",
       "odds": 3.5,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:52+00:00",
+      "checked": "2026-12-02T02:49:15+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Draw",
-      "odds": 3.6,
+      "odds": 3.65,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-11-30T19:23:24+00:00",
+      "checked": "2026-12-02T02:49:00+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Draw",
-      "odds": 3.6,
+      "odds": 3.55,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:48:55+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2599,25 +1789,25 @@
       "market": "Győztes: Draw",
       "odds": 3.87,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:49:38+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Draw",
-      "odds": 3.55,
+      "odds": 3.65,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:51+00:00",
+      "checked": "2026-12-02T02:48:54+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Draw",
-      "odds": 3.75,
+      "odds": 3.65,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "checked": "2026-12-02T02:48:57+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2626,16 +1816,7 @@
       "market": "Győztes: Draw",
       "odds": 3.5,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
-      "kickoff": "2026-12-02T20:15:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Aston Villa – Everton",
-      "market": "Győztes: Draw",
-      "odds": 3.58,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-11-30T19:22:14+00:00",
+      "checked": "2026-12-02T02:49:53+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2643,17 +1824,26 @@
       "match": "Aston Villa – Everton",
       "market": "Győztes: Draw",
       "odds": 3.6,
-      "source": "The Odds API / William Hill (nem Tippmix)",
-      "checked": "2026-11-30T19:23:09+00:00",
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Draw",
-      "odds": 3.8,
+      "odds": 3.5,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Draw",
+      "odds": 3.85,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-11-30T19:23:59+00:00",
+      "checked": "2026-12-02T02:49:45+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2662,7 +1852,7 @@
       "market": "Győztes: Draw",
       "odds": 3.76,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:24:06+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
@@ -2671,40 +1861,850 @@
       "market": "Győztes: Draw",
       "odds": 3.8,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-11-30T19:22:52+00:00",
+      "checked": "2026-12-02T02:49:18+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Draw",
-      "odds": 3.71,
+      "odds": 3.66,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:12+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
       "market": "Győztes: Draw",
-      "odds": 3.7,
+      "odds": 3.65,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-11-30T19:23:10+00:00",
+      "checked": "2026-12-02T02:49:52+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Aston Villa – Everton",
+      "market": "Győztes: Draw",
+      "odds": 3.73,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.5,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:15+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.7,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-02T02:49:00+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.4,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:55+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.84,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.7,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:54+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.55,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:57+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.6,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-02T02:49:53+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.68,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.6,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.95,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-02T02:49:45+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.74,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.7,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-02T02:49:18+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.87,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-02T02:49:12+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.9,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:52+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Aston Villa – Everton",
+      "market": "Győztes: Everton",
+      "odds": 3.88,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.05,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:57+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.23,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.15,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:54+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.05,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:55+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.15,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-02T02:49:00+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 1.98,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:15+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.05,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.15,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-02T02:49:53+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.15,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.24,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-02T02:49:45+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.17,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.05,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-02T02:49:18+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.14,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-02T02:49:12+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.15,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:52+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Bournemouth",
+      "odds": 2.16,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.05,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:57+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.34,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.2,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:54+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 2.95,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:55+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.2,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-02T02:49:00+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.1,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:15+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.17,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.1,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-02T02:49:53+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.1,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.45,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-02T02:49:45+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.25,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.4,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-02T02:49:18+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.33,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-02T02:49:12+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.35,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:52+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Brighton and Hove Albion",
+      "odds": 3.37,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.55,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:57+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
       "market": "Győztes: Draw",
       "odds": 3.74,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.55,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:54+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.45,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:55+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.55,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-02T02:49:00+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.4,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:15+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.5,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.4,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-02T02:49:53+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.4,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.7,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-02T02:49:45+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.64,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.6,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-02T02:49:18+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.51,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-02T02:49:12+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.5,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:52+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Bournemouth – Brighton and Hove Albion",
+      "market": "Győztes: Draw",
+      "odds": 3.69,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-11-30T19:23:38+00:00",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.8,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:15+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.97,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-02T02:49:00+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.82,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:55+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 2.0,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.99,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:54+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.86,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:57+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.95,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-02T02:49:53+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.84,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.95,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 2.04,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-02T02:49:45+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.97,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.9,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-02T02:49:18+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.95,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-02T02:49:12+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 1.95,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:52+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Arsenal",
+      "odds": 2.0,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.6,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:15+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.7,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-02T02:49:00+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.55,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:55+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.98,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.75,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:54+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.65,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-02T02:48:57+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.6,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-02T02:49:53+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.7,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-02T02:49:23+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.6,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-02T02:49:38+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.95,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-02T02:49:45+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.92,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.8,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-02T02:49:18+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.78,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-02T02:49:12+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.8,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-02T02:49:52+00:00",
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Brentford – Arsenal",
+      "market": "Győztes: Brentford",
+      "odds": 3.85,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-02T02:49:51+00:00",
       "kickoff": "2026-12-02T20:15:00+00:00"
     }
   ],
   "source": "The Odds API",
   "quota_spent_this_run": 3,
-  "quota_remaining": 389,
+  "quota_remaining": 497,
   "sports_checked": [
     "soccer_epl",
     "soccer_germany_bundesliga",
