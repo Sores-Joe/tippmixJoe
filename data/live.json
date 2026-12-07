@@ -1,2183 +1,158 @@
 {
-  "updated_at": "2026-12-06T15:45:00.410972+00:00",
+  "updated_at": "2026-12-07T19:48:15.757316+00:00",
   "events": [
     {
       "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 4.26,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 3.9,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 3.88,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 3.75,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 4.07,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 3.9,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:55+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 3.8,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:34+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 3.9,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:35+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 4.1,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-12-06T15:44:42+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 3.8,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 4.0,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:19+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 4.1,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 3.9,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 3.75,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Draw",
-      "odds": 4.2,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.4,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.1,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.1,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.0,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.38,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.1,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:55+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.15,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:34+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.2,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:35+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.35,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-12-06T15:44:42+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.1,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.32,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:19+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.3,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.15,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.0,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: Elversberg",
-      "odds": 3.35,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 2.05,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 1.86,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 2.0,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 1.94,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 2.06,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 1.98,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:55+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 2.07,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:34+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 2.05,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:35+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 2.16,
-      "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-12-06T15:44:42+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 1.95,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 2.03,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:19+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 2.02,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 1.94,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 1.88,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Elversberg – VfB Stuttgart",
-      "market": "Győztes: VfB Stuttgart",
-      "odds": 2.05,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.88,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:49+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.75,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.78,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:33+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.76,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.95,
-      "source": "The Odds API / Matchbook (nem Tippmix)",
-      "checked": "2026-12-06T15:44:41+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.85,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.86,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:43:07+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.83,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:11+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.92,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.81,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:43:33+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.95,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:32+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.88,
-      "source": "The Odds API / GTbets (nem Tippmix)",
-      "checked": "2026-12-06T15:44:33+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.89,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.76,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Arsenal",
-      "odds": 1.89,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:39+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.62,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:49+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.3,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.5,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:33+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.45,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.7,
-      "source": "The Odds API / Matchbook (nem Tippmix)",
-      "checked": "2026-12-06T15:44:41+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.4,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.55,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:43:07+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.5,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:11+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.65,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.53,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:43:33+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.7,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:32+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.6,
-      "source": "The Odds API / GTbets (nem Tippmix)",
-      "checked": "2026-12-06T15:44:33+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.6,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.25,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Draw",
-      "odds": 3.6,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:39+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.58,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:49+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.0,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.1,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:33+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.0,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.5,
-      "source": "The Odds API / Matchbook (nem Tippmix)",
-      "checked": "2026-12-06T15:44:41+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.0,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.2,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:43:07+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.4,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:11+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.25,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.1,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:43:33+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.31,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:32+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.14,
-      "source": "The Odds API / GTbets (nem Tippmix)",
-      "checked": "2026-12-06T15:44:33+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.6,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.0,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Tottenham Hotspur – Arsenal",
-      "market": "Győztes: Tottenham Hotspur",
-      "odds": 4.6,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:39+00:00",
-      "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.24,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 3.9,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.2,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.38,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.3,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.0,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.2,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.0,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.25,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.2,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.3,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 3.95,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 3.8,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.4,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Draw",
-      "odds": 4.1,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:26+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.5,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.44,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.4,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.53,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.45,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.39,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.47,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.44,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.49,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.5,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.53,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.47,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.42,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.4,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Juventus",
-      "odds": 1.47,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:26+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 7.73,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 6.5,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 6.75,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 7.41,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 7.2,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 6.7,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 7.0,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 6.75,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 7.2,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 7.0,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 7.5,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 6.5,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 6.25,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 7.25,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Juventus – Udinese",
-      "market": "Győztes: Udinese",
-      "odds": 7.3,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:26+00:00",
-      "kickoff": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.2,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.29,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.31,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.25,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.25,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.18,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.25,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.29,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.28,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.21,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.27,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.24,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.29,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.22,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: AC Milan",
-      "odds": 1.27,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:26+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 6.0,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 5.7,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 6.15,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 5.6,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 6.2,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 6.0,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 5.0,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 6.05,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 6.05,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 5.2,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 5.8,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 5.5,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 6.1,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 6.1,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Draw",
-      "odds": 5.65,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:26+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 9.5,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 9.6,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 11.4,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 9.0,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 10.0,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 11.0,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 9.5,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 11.25,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 11.33,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 9.5,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 11.0,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 10.0,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 12.0,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 10.5,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "AC Milan – Parma",
-      "market": "Győztes: Parma",
-      "odds": 10.0,
-      "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:26+00:00",
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.47,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.25,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.25,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.55,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.4,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.3,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.3,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.28,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.35,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.45,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.3,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.6,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.7,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.45,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Draw",
-      "odds": 3.27,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.37,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.2,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.0,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.44,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.25,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.3,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.2,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.16,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.05,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.34,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.05,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.3,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.4,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.15,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Sassuolo",
-      "odds": 3.15,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.24,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.15,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.1,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.26,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.18,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.2,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.0,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.19,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.15,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.19,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.0,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.12,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.17,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.06,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Venezia – Sassuolo",
-      "market": "Győztes: Venezia",
-      "odds": 2.15,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-07T17:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Cagliari",
-      "odds": 4.89,
+      "odds": 5.21,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 4.6,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 4.4,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 5.08,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 4.9,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 4.9,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 4.9,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 4.7,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 4.5,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 5.0,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 5.3,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:44:48+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Cagliari",
       "odds": 4.8,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 5.6,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 5.0,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Cagliari",
-      "odds": 4.75,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 4.03,
-      "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 3.75,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:44:33+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 4.5,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:20+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 5.07,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:44:32+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 4.9,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-07T19:45:16+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 5.2,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 4.25,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:42+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 4.9,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-07T19:46:36+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 4.6,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:46:52+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 4.9,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 4.8,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 5.5,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 4.9,
+      "source": "The Odds API / PMU (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 5.75,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:45+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Cagliari",
+      "odds": 5.2,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:34+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.76,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:44:48+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.5,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:44:33+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
@@ -2185,134 +160,134 @@
       "market": "Győztes: Draw",
       "odds": 3.8,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 4.12,
-      "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 3.9,
-      "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 4.0,
-      "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 3.9,
-      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:47:20+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Draw",
       "odds": 3.8,
-      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 3.95,
-      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 4.05,
-      "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 4.1,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:44:32+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Draw",
       "odds": 3.75,
+      "source": "The Odds API / Codere (IT) (nem Tippmix)",
+      "checked": "2026-12-07T19:45:16+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.8,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.6,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:42+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.75,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-07T19:46:36+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.9,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:46:52+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.85,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.5,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.75,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Draw",
+      "odds": 3.45,
       "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Draw",
-      "odds": 4.25,
+      "odds": 3.9,
       "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:47:45+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Draw",
-      "odds": 3.95,
+      "odds": 3.6,
       "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Draw",
-      "odds": 3.83,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:47:34+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
-      "odds": 1.72,
+      "odds": 1.75,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:56+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:44:48+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
-      "odds": 1.67,
+      "odds": 1.7,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:44:33+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
@@ -2320,26 +295,26 @@
       "market": "Győztes: Fiorentina",
       "odds": 1.6,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:31+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:47:20+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
-      "odds": 1.74,
+      "odds": 1.72,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:06+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:44:32+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
-      "odds": 1.67,
+      "odds": 1.69,
       "source": "The Odds API / Codere (IT) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:45:16+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
@@ -2347,26 +322,26 @@
       "market": "Győztes: Fiorentina",
       "odds": 1.65,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
-      "odds": 1.52,
+      "odds": 1.6,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:47:42+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
-      "odds": 1.65,
+      "odds": 1.69,
       "source": "The Odds API / MyBookie.ag (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:46:36+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
@@ -2374,79 +349,79 @@
       "market": "Győztes: Fiorentina",
       "odds": 1.62,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:46:52+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
-      "odds": 1.71,
+      "odds": 1.69,
       "source": "The Odds API / Marathon Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:47+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
-      "odds": 1.61,
+      "odds": 1.7,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Fiorentina",
+      "odds": 1.66,
       "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:59+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Fiorentina",
-      "odds": 1.53,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:29+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Fiorentina – Cagliari",
-      "market": "Győztes: Fiorentina",
-      "odds": 1.64,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:18+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
       "odds": 1.56,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:57+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "source": "The Odds API / PMU (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Fiorentina – Cagliari",
+      "market": "Győztes: Fiorentina",
+      "odds": 1.68,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:45+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Fiorentina – Cagliari",
       "market": "Győztes: Fiorentina",
       "odds": 1.62,
-      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:42:42+00:00",
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:34+00:00",
+      "kickoff": "2026-12-07T19:55:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
-      "odds": 3.55,
+      "odds": 3.61,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
+      "checked": "2026-12-07T19:48:01+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
-      "odds": 3.4,
+      "odds": 3.5,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:55+00:00",
+      "checked": "2026-12-07T19:47:54+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
@@ -2455,25 +430,34 @@
       "market": "Győztes: Draw",
       "odds": 3.72,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
+      "checked": "2026-12-07T19:48:00+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
-      "odds": 3.45,
+      "odds": 3.42,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
+      "checked": "2026-12-07T19:47:00+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
-      "odds": 3.25,
+      "odds": 3.4,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Draw",
+      "odds": 3.4,
       "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
+      "checked": "2026-12-07T19:47:49+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
@@ -2482,16 +466,16 @@
       "market": "Győztes: Draw",
       "odds": 3.4,
       "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
+      "checked": "2026-12-07T19:47:39+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
-      "odds": 3.4,
+      "odds": 3.3,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
+      "checked": "2026-12-07T19:48:03+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
@@ -2500,52 +484,34 @@
       "market": "Győztes: Draw",
       "odds": 3.6,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:35+00:00",
+      "checked": "2026-12-07T19:47:47+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
-      "odds": 3.65,
+      "odds": 3.75,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-12-06T15:44:42+00:00",
+      "checked": "2026-12-07T19:47:53+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
-      "odds": 3.4,
+      "odds": 3.45,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
+      "checked": "2026-12-07T19:47:41+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
-      "odds": 3.4,
+      "odds": 3.45,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-12-06T15:44:36+00:00",
-      "kickoff": "2026-12-11T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Hamburger SV – FC Schalke 04",
-      "market": "Győztes: Draw",
-      "odds": 3.55,
-      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
-      "kickoff": "2026-12-11T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Hamburger SV – FC Schalke 04",
-      "market": "Győztes: Draw",
-      "odds": 3.35,
-      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
+      "checked": "2026-12-07T19:47:19+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
@@ -2553,26 +519,35 @@
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
       "odds": 3.6,
-      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: Draw",
-      "odds": 3.2,
-      "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
+      "odds": 3.4,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:02+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Draw",
+      "odds": 3.65,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: FC Schalke 04",
-      "odds": 3.14,
+      "odds": 3.03,
       "source": "The Odds API / Pinnacle (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
+      "checked": "2026-12-07T19:48:01+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
@@ -2581,7 +556,7 @@
       "market": "Győztes: FC Schalke 04",
       "odds": 2.8,
       "source": "The Odds API / Winamax (DE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:55+00:00",
+      "checked": "2026-12-07T19:47:54+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
@@ -2590,34 +565,16 @@
       "market": "Győztes: FC Schalke 04",
       "odds": 3.19,
       "source": "The Odds API / 1xBet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
+      "checked": "2026-12-07T19:48:00+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: FC Schalke 04",
-      "odds": 2.98,
+      "odds": 2.87,
       "source": "The Odds API / Betclic (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
-      "kickoff": "2026-12-11T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Hamburger SV – FC Schalke 04",
-      "market": "Győztes: FC Schalke 04",
-      "odds": 2.7,
-      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:54+00:00",
-      "kickoff": "2026-12-11T19:30:00+00:00"
-    },
-    {
-      "sport": "Labdarúgás",
-      "match": "Hamburger SV – FC Schalke 04",
-      "market": "Győztes: FC Schalke 04",
-      "odds": 3.0,
-      "source": "The Odds API / 888sport (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
+      "checked": "2026-12-07T19:47:00+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
@@ -2625,44 +582,71 @@
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: FC Schalke 04",
       "odds": 2.9,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: FC Schalke 04",
+      "odds": 2.75,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: FC Schalke 04",
+      "odds": 2.9,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: FC Schalke 04",
+      "odds": 2.75,
       "source": "The Odds API / Unibet (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
+      "checked": "2026-12-07T19:48:03+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: FC Schalke 04",
-      "odds": 3.1,
+      "odds": 3.0,
       "source": "The Odds API / Tipico (nem Tippmix)",
-      "checked": "2026-12-06T15:44:35+00:00",
+      "checked": "2026-12-07T19:47:47+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: FC Schalke 04",
-      "odds": 3.2,
+      "odds": 3.1,
       "source": "The Odds API / Betfair (nem Tippmix)",
-      "checked": "2026-12-06T15:44:42+00:00",
+      "checked": "2026-12-07T19:47:53+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: FC Schalke 04",
-      "odds": 3.1,
+      "odds": 2.92,
       "source": "The Odds API / Nordic Bet (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
+      "checked": "2026-12-07T19:47:41+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: FC Schalke 04",
-      "odds": 3.1,
+      "odds": 2.92,
       "source": "The Odds API / Betsson (nem Tippmix)",
-      "checked": "2026-12-06T15:44:36+00:00",
+      "checked": "2026-12-07T19:47:19+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
@@ -2671,40 +655,2056 @@
       "market": "Győztes: FC Schalke 04",
       "odds": 3.05,
       "source": "The Odds API / Unibet (NL) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:53+00:00",
+      "checked": "2026-12-07T19:48:01+00:00",
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "sport": "Labdarúgás",
       "match": "Hamburger SV – FC Schalke 04",
       "market": "Győztes: FC Schalke 04",
+      "odds": 2.95,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:02+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: FC Schalke 04",
+      "odds": 3.15,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.36,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.25,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.31,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:00+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.18,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:00+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.25,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.2,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.25,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.15,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.25,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:47:47+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.38,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:53+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.32,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.32,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-07T19:47:19+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.3,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.2,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:02+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Hamburger SV – FC Schalke 04",
+      "market": "Győztes: Hamburger SV",
+      "odds": 2.33,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.91,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.84,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.6,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:35+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.6,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.8,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:33+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.9,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.96,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:10+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.68,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:42:56+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.6,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:42+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.7,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-07T19:46:36+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.75,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:05+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.95,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:56+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.85,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.6,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:34+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Draw",
+      "odds": 3.85,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:45+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.16,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.17,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.1,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:35+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.1,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.05,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:33+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.05,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.24,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:10+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.03,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:42:56+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 1.98,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:42+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.1,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-07T19:46:36+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.0,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:05+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.18,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:56+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.23,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.14,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:34+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Frosinone",
+      "odds": 2.23,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:45+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.2,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.08,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.0,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:35+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.0,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 2.95,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:33+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.2,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.17,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:10+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 2.98,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:42:56+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 2.9,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:42+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.0,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-07T19:46:36+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 2.9,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:05+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.35,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:56+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.05,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
       "odds": 2.9,
       "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:15+00:00",
-      "kickoff": "2026-12-11T19:30:00+00:00"
+      "checked": "2026-12-07T19:47:34+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
     },
     {
       "sport": "Labdarúgás",
-      "match": "Hamburger SV – FC Schalke 04",
-      "market": "Győztes: FC Schalke 04",
-      "odds": 3.1,
+      "match": "Udinese – Frosinone",
+      "market": "Győztes: Udinese",
+      "odds": 3.05,
       "source": "The Odds API / Unibet (SE) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:13+00:00",
-      "kickoff": "2026-12-11T19:30:00+00:00"
+      "checked": "2026-12-07T19:47:45+00:00",
+      "kickoff": "2026-12-11T19:45:00+00:00"
     },
     {
       "sport": "Labdarúgás",
-      "match": "Hamburger SV – FC Schalke 04",
-      "market": "Győztes: FC Schalke 04",
-      "odds": 2.8,
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.56,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.57,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.5,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:35+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.5,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.4,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:33+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.45,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.65,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:10+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.35,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:42:56+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.3,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:42+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.45,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-07T19:46:36+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.35,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:05+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.58,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:56+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.33,
       "source": "The Odds API / PMU (FR) (nem Tippmix)",
-      "checked": "2026-12-06T15:44:14+00:00",
-      "kickoff": "2026-12-11T19:30:00+00:00"
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.48,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Cagliari",
+      "odds": 2.4,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:34+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.36,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.34,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.1,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:35+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.1,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.3,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:33+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.3,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.44,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:10+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.22,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:42:56+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.1,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:42+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.24,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-07T19:46:36+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.25,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:05+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.35,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:56+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.1,
+      "source": "The Odds API / PMU (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.35,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Draw",
+      "odds": 3.2,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:34+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.93,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.8,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.7,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:35+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.7,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.7,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:33+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.85,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.88,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:10+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.75,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:42:56+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.7,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:42+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.76,
+      "source": "The Odds API / MyBookie.ag (nem Tippmix)",
+      "checked": "2026-12-07T19:46:36+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.65,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:05+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.96,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:56+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.65,
+      "source": "The Odds API / PMU (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.85,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:04+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Cagliari – Venezia",
+      "market": "Győztes: Venezia",
+      "odds": 2.75,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:34+00:00",
+      "kickoff": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.63,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.4,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.81,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.72,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:14+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.5,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.6,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.3,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.6,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.4,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.7,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:47:47+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.6,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-07T19:47:19+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.65,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.65,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:53+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 4.1,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: 1. FC Köln",
+      "odds": 3.8,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:02+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.25,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.2,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.41,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.3,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:14+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.1,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 3.9,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.0,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 3.9,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 3.9,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.2,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:47:47+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.05,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-07T19:47:19+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.1,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.3,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:53+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.35,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: Draw",
+      "odds": 4.0,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:02+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.92,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.8,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.9,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.85,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:14+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.76,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.83,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.78,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.83,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.73,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.83,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:47:47+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.85,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-07T19:47:19+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.85,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.93,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:53+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.82,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "1. FC Köln – RB Leipzig",
+      "market": "Győztes: RB Leipzig",
+      "odds": 1.74,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:02+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.63,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 4.9,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.9,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.75,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:14+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.0,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.0,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.0,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.0,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.0,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.5,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:47:47+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.9,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:53+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.75,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 5.7,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-07T19:47:19+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 6.0,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:02+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Augsburg",
+      "odds": 6.5,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.51,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.47,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.54,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.5,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:14+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.46,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.44,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.4,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.44,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.4,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.47,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:47:47+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.55,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:53+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.48,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.48,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-07T19:47:19+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.4,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:02+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Borussia Dortmund",
+      "odds": 1.43,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 5.13,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 5.0,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 5.08,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 4.95,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:14+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 4.65,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 4.6,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 5.1,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 4.6,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 4.6,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 5.2,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:47:47+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 5.3,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:53+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 4.75,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 4.7,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-07T19:47:19+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 4.9,
+      "source": "The Odds API / LeoVegas (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:02+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "Borussia Dortmund – Augsburg",
+      "market": "Győztes: Draw",
+      "odds": 5.25,
+      "source": "The Odds API / Unibet (NL) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.86,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.75,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.92,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.82,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:14+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.65,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.6,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.65,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.6,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.5,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.7,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:47:47+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.95,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:53+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.7,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-07T19:47:19+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.7,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.45,
+      "source": "The Odds API / PMU (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:07+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Draw",
+      "odds": 3.85,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.89,
+      "source": "The Odds API / Pinnacle (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.7,
+      "source": "The Odds API / Winamax (DE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 3.06,
+      "source": "The Odds API / 1xBet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.98,
+      "source": "The Odds API / Marathon Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:48:14+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.77,
+      "source": "The Odds API / Betclic (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:00+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.8,
+      "source": "The Odds API / William Hill (nem Tippmix)",
+      "checked": "2026-12-07T19:48:01+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.65,
+      "source": "The Odds API / Winamax (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:49+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.8,
+      "source": "The Odds API / 888sport (nem Tippmix)",
+      "checked": "2026-12-07T19:47:39+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.7,
+      "source": "The Odds API / Unibet (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:03+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.85,
+      "source": "The Odds API / Tipico (nem Tippmix)",
+      "checked": "2026-12-07T19:47:47+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.92,
+      "source": "The Odds API / Betfair (nem Tippmix)",
+      "checked": "2026-12-07T19:47:53+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.82,
+      "source": "The Odds API / Betsson (nem Tippmix)",
+      "checked": "2026-12-07T19:47:19+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.85,
+      "source": "The Odds API / Nordic Bet (nem Tippmix)",
+      "checked": "2026-12-07T19:47:41+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 2.75,
+      "source": "The Odds API / PMU (FR) (nem Tippmix)",
+      "checked": "2026-12-07T19:48:07+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
+    },
+    {
+      "sport": "Labdarúgás",
+      "match": "SC Paderborn – Elversberg",
+      "market": "Győztes: Elversberg",
+      "odds": 3.05,
+      "source": "The Odds API / Unibet (SE) (nem Tippmix)",
+      "checked": "2026-12-07T19:47:54+00:00",
+      "kickoff": "2026-12-12T14:30:00+00:00"
     }
   ],
   "source": "The Odds API",
   "quota_spent_this_run": 3,
-  "quota_remaining": 485,
+  "quota_remaining": 482,
   "sports_checked": [
     "soccer_epl",
     "soccer_germany_bundesliga",
